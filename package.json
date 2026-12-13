@@ -1,0 +1,16 @@
+{
+  "name": "railway-vless",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VLESS over WebSocket with a base64 subscription",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
